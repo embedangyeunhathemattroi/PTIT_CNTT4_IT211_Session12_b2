@@ -1,0 +1,28 @@
+2026-05-27T12:25:46.132+07:00  INFO 29800 --- [JavaWebService_SS12_b2] [restartedMain] c.e.j.JavaWebServiceSs12B2Application    : Starting JavaWebServiceSs12B2Application using Java 21.0.10 with PID 29800 (C:\Users\TRONG TIN\Downloads\javaservice\JavaWebService_SS12_b2\build\classes\java\main started by TRONG TIN in C:\Users\TRONG TIN\Downloads\javaservice\JavaWebService_SS12_b2)
+2026-05-27T12:25:46.136+07:00 DEBUG 29800 --- [JavaWebService_SS12_b2] [restartedMain] c.e.j.JavaWebServiceSs12B2Application    : Running with Spring Boot v4.0.6, Spring v7.0.7
+2026-05-27T12:25:46.138+07:00  INFO 29800 --- [JavaWebService_SS12_b2] [restartedMain] c.e.j.JavaWebServiceSs12B2Application    : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T12:25:48.115+07:00  INFO 29800 --- [JavaWebService_SS12_b2] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T12:25:48.116+07:00  INFO 29800 --- [JavaWebService_SS12_b2] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27T12:25:48.493+07:00  INFO 29800 --- [JavaWebService_SS12_b2] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-27T12:25:48.580+07:00  INFO 29800 --- [JavaWebService_SS12_b2] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-27T12:25:49.512+07:00  INFO 29800 --- [JavaWebService_SS12_b2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T12:25:50.025+07:00  INFO 29800 --- [JavaWebService_SS12_b2] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@78d40e9c
+2026-05-27T12:25:50.027+07:00  INFO 29800 --- [JavaWebService_SS12_b2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T12:25:50.109+07:00  WARN 29800 --- [JavaWebService_SS12_b2] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T12:25:50.144+07:00  INFO 29800 --- [JavaWebService_SS12_b2] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_restapi_cntt4_ss10_b2?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: db_restapi_cntt4_ss10_b2/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27T12:25:50.871+07:00  INFO 29800 --- [JavaWebService_SS12_b2] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T12:25:51.122+07:00  WARN 29800 --- [JavaWebService_SS12_b2] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T12:25:51.916+07:00  INFO 29800 --- [JavaWebService_SS12_b2] [restartedMain] c.e.j.JavaWebServiceSs12B2Application    : Started JavaWebServiceSs12B2Application in 6.601 seconds (process running for 7.721)
+2026-05-27T12:27:49.063+07:00  INFO 29800 --- [JavaWebService_SS12_b2] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-27T12:27:49.079+07:00  INFO 29800 --- [JavaWebService_SS12_b2] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
